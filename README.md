@@ -23,7 +23,7 @@
          ||,'    ,'   |       |         \  |              / \                                           \
 _________|/    ,'     |      /           | |             |  |                                            |
 _____________,'      ,',_____|      |    | |              \ |      chavatte@duck.com                     |
-             |     ,','      |      |    | |                |                       chavatte.vercel.app  |
+             |     ,','      |      |    | |                |                   home.chavatte.dpdns.org  |
              |   ,','    ____|_____/    /  |                |    ________________________________________|___
              | ,','  __/ |             /   |                |  /                                            /
 _____________|','   ///_/-------------/   |                 \_/____________________________________________/
@@ -32,7 +32,11 @@ _____________|','   ///_/-------------/   |                 \_/_________________
 
 # 👁️ DEVCHAVATTE // GHOST_NODE
 
-> **Backend Engineering · DevSecOps · SecOps · Cybersecurity · AI Automation**
+> **Senior DevSecOps & Threat Intelligence Engineer · AppSec · Backend Engineering · AI Automation**
+>
+> 55 Threat Lab reports · 4 Zenodo DOIs · 480h Red Team residency (Hackers do Bem) · 50+ certifications
+>
+> [Portfolio](https://home.chavatte.dpdns.org/) · [Threat Lab](https://home.chavatte.dpdns.org/articles) · [LinkedIn](https://www.linkedin.com/in/jcchavatte/) · [ORCID 0009-0001-8432-4349](https://orcid.org/0009-0001-8432-4349)
 
 ```text
 ┌─────────────────────────────────────────────────────────────┐
@@ -48,7 +52,7 @@ _____________|','   ///_/-------------/   |                 \_/_________________
 
 <p align="center">
   <a href="https://github.com/sponsors/chavatte"><img src="https://img.shields.io/badge/SPONSOR-111111?style=for-the-badge&logo=github&logoColor=white" alt="Sponsor" /></a>
-  <a href="https://chavatte.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-111111?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://home.chavatte.dpdns.org/"><img src="https://img.shields.io/badge/PORTFOLIO-111111?style=for-the-badge&logo=gnuterminal&logoColor=white" alt="Portfolio" /></a>
   <a href="https://chavatte.web1337.net/iauniverse/"><img src="https://img.shields.io/badge/AI%20BLOG-111111?style=for-the-badge&logo=bookstack&logoColor=white" alt="AI Blog" /></a>
 </p>
 
@@ -189,7 +193,7 @@ observe ──► analyze ──► build ──► test ──► harden ──
 ```
 
 <p align="center">
-  <a href="https://chavatte.vercel.app/articles">
+  <a href="https://home.chavatte.dpdns.org/articles">
     <img
       src="https://api-chavatte-online.fly.dev/svg"
       alt="Top Security Articles"
@@ -255,7 +259,7 @@ status: ACTIVE
 
 > DevSecOps control plane combining Zero Trust access, honeypot deception, and real-time threat intelligence feeds.
 
-🔗 **Telemetry:** [🔥 Active Blocklist](https://api-chavatte-online.fly.dev/firewall-ips) · [🌐 Portfolio](https://chavatte.vercel.app/)
+🔗 **Telemetry:** [🔥 Active Blocklist](https://api-chavatte-online.fly.dev/firewall-ips) · [🌐 Portfolio](https://home.chavatte.dpdns.org/)
 
 ---
 
@@ -289,7 +293,7 @@ status: ACTIVE
 
 > Desktop security tooling focused on local attack surface, JavaScript / Node.js dependency security, endpoint visibility, and automated remediation.
 
-🔗 **Links:** [💻 Repository](https://github.com/chavatte/sentinel-forge) · [🌐 Case Study](https://chavatte.vercel.app/projects/sentinel-forge)
+🔗 **Links:** [💻 Repository](https://github.com/chavatte/sentinel-forge) · [🌐 Case Study](https://home.chavatte.dpdns.org/projects/sentinel-forge)
 
 ---
 
@@ -315,7 +319,7 @@ status: ACTIVE
 
 > Security operations platform focused on Node.js supply-chain protection, operational metrics, threat analytics, and security governance.
 
-🔗 **Links:** [💻 Repository](https://github.com/chavatte/sentinel-ops) · [🌐 Case Study](https://chavatte.vercel.app/projects/sentinel-ops)
+🔗 **Links:** [💻 Repository](https://github.com/chavatte/sentinel-ops) · [🌐 Case Study](https://home.chavatte.dpdns.org/projects/sentinel-ops)
 
 ---
 
@@ -340,7 +344,7 @@ status: ACTIVE
 
 > Terminal-oriented DevSecOps tooling for standardized Git workflows and automated pre-commit security auditing.
 
-🔗 **Links:** [💻 Repository](https://github.com/chavatte/sentinel-git-ops) · [🌐 Case Study](https://chavatte.vercel.app/projects/sentinel-git-ops)
+🔗 **Links:** [💻 Repository](https://github.com/chavatte/sentinel-git-ops) · [🌐 Case Study](https://home.chavatte.dpdns.org/projects/sentinel-git-ops)
 
 ---
 
@@ -365,7 +369,7 @@ status: ACTIVE
 
 > Production-grade Node.js and Express boilerplate focused on backend security, resilience, authentication, and multi-schema data architecture.
 
-🔗 **Links:** [💻 Repository](https://github.com/chavatte/enoch-engine-api) · [🌐 Case Study](https://chavatte.vercel.app/projects/enoch-engine)
+🔗 **Links:** [💻 Repository](https://github.com/chavatte/enoch-engine-api) · [🌐 Case Study](https://home.chavatte.dpdns.org/projects/enoch-engine)
 
 ---
 
@@ -390,7 +394,7 @@ status: ACTIVE
 
 > SOC-oriented pipeline designed around automated phishing detection and external threat intelligence enrichment.
 
-🔗 **Links:** [🌐 Case Study](https://chavatte.vercel.app/projects/enoch-soc)
+🔗 **Links:** [🌐 Case Study](https://home.chavatte.dpdns.org/projects/enoch-soc)
 
 ---
 
@@ -439,7 +443,7 @@ status: ACTIVE
 
 > Security-oriented container repository for CasaOS environments and self-hosted HomeLab infrastructure.
 
-🔗 **Links:** [🌐 Case Study](https://chavatte.vercel.app/projects/chavatte-store)
+🔗 **Links:** [🌐 Case Study](https://home.chavatte.dpdns.org/projects/chavatte-store)
 
 </details>
 
@@ -540,7 +544,7 @@ RESEARCH AREAS
 | Hackers do Bem — Básico                               |   64h | [📜 Certificate](https://pub-2ec9f1f75e8149f8bf0fda049fe65aee.r2.dev/certificates/pdfs/HackersDoBem_basico.pdf)                                                                                    |
 | Hackers do Bem — Fundamental                          |   96h | [📜 Certificate](https://pub-2ec9f1f75e8149f8bf0fda049fe65aee.r2.dev/certificates/pdfs/HackersDoBem_fundametal.pdf)                                                                                |
 | Hackers do Bem — Especialização: Red Team             |   80h | [📜 Certificate](https://pub-2ec9f1f75e8149f8bf0fda049fe65aee.r2.dev/certificates/pdfs/HackersDoBem_especializado.pdf)                                                                             |
-| Hackers do Bem — Residência: Avaliação de Ferramentas |  480h | [📜 Certificate](https://pub-2ec9f1f75e8149f8bf0fda049fe65aee.r2.dev/certificates/pdfs/HackersDoBem_residencia.pdf)                                                                                |
+| Hackers do Bem — Residência: Especialização Red Team |  480h | [📜 Certificate](https://pub-2ec9f1f75e8149f8bf0fda049fe65aee.r2.dev/certificates/pdfs/HackersDoBem_residencia.pdf)                                                                                |
 | CyberOps Associate                                    |   70h | [🏅 Credly](https://www.credly.com/badges/138500de-fd07-4885-bb5a-d3bfcd018d4e) · [📜 Certificate](https://pub-2ec9f1f75e8149f8bf0fda049fe65aee.r2.dev/certificates/pdfs/Cisco_SENAI_CyberOps.pdf) |
 | Cybersecurity Analyst Career                          |     — | [🏅 Credly](https://www.credly.com/badges/a798b131-797c-46a1-8cee-f59b8386db67) · [📜 Certificate](https://pub-2ec9f1f75e8149f8bf0fda049fe65aee.r2.dev/certificates/pdfs/CISCO__Cybersecurity.pdf) |
 | Cybersecurity Essentials                              |     — | [🏅 Credly](https://www.credly.com/badges/a71e61e6-1df4-43bd-a52d-5dc3e8bdb505)                                                                                                                    |
@@ -582,7 +586,7 @@ RESEARCH AREAS
 
 | Training                       | Verification                                                                                                           |
 | ------------------------------ | ---------------------------------------------------------------------------------------------------------------------- |
-| Azure AI Fundamentals          | [🎓 DIO](https://www.dio.me/certificate/DJWKRGD3) · [💻 GitHub](https://github.com/chavatte/LAB-900-DIO)               |
+| Bootcamp Microsoft Azure AI Fundamentals (DIO)          | [🎓 DIO](https://www.dio.me/certificate/DJWKRGD3) · [💻 GitHub](https://github.com/chavatte/LAB-900-DIO)               |
 | Generative AI & Claude 3 — AWS | [🎓 DIO](https://www.dio.me/certificate/OV4DLI0P)                                                                      |
 | AI for Tech — GitHub Copilot   | [🎓 DIO](https://www.dio.me/certificate/5JR9UHQQ) · [💻 GitHub](https://github.com/chavatte/LAB-MICROSOFT-COPILOT-DIO) |
 | AI Agents                      | [🎓 DIO](https://www.dio.me/certificate/3XK9IVOG)                                                                      |
@@ -592,7 +596,7 @@ RESEARCH AREAS
 
 | Training                                            | Hours | Verification                                                                                                                                                                                    |
 | --------------------------------------------------- | ----: | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Sistemas Complexos e Inteligência Coletiva — UFSCar |     — | [📜 Certificate](https://pub-2ec9f1f75e8149f8bf0fda049fe65aee.r2.dev/certificates/pdfs/UFSCAR___Sistemas_Complexos_e_Int.pdf) · [🔬 Project](https://chavatte.vercel.app/projects/market-share) |
+| Sistemas Complexos e Inteligência Coletiva — UFSCar |     — | [📜 Certificate](https://pub-2ec9f1f75e8149f8bf0fda049fe65aee.r2.dev/certificates/pdfs/UFSCAR___Sistemas_Complexos_e_Int.pdf) · [🔬 Project](https://home.chavatte.dpdns.org/projects/market-share) |
 | Computação I — USP                                  |     — | [📜 Certificate](https://pub-2ec9f1f75e8149f8bf0fda049fe65aee.r2.dev/certificates/pdfs/USP___Computao_I.pdf)                                                                                    |
 | Desvendando a Blockchain — SENAI                    |     — | [📜 Certificate](https://pub-2ec9f1f75e8149f8bf0fda049fe65aee.r2.dev/certificates/pdfs/SENAI___Desvendando_a_BlockChainp.pdf)                                                                   |
 | Cyber Academy 2024 — FEBRABAN                       |   40h | [📜 Certificate](https://pub-2ec9f1f75e8149f8bf0fda049fe65aee.r2.dev/certificates/pdfs/FEBRABAN_cyber_academy_2024.pdf)                                                                         |
@@ -602,7 +606,7 @@ RESEARCH AREAS
 
 SECURITY TRACK
 Hackers do Bem → Networking → CyberOps → Red Team
-→ Tool Evaluation Residency
+→ Red Team Residency (480h)
 
 ENGINEERING TRACK
 Full Stack → Backend/API → Java → Python → Cloud
@@ -712,7 +716,7 @@ the source is the evidence.
 
 <p align="center">
 
-## ⚡ [INITIATE CONNECTION](https://chavatte.vercel.app/)
+## ⚡ [INITIATE CONNECTION](https://home.chavatte.dpdns.org/)
 
 </p>
 
