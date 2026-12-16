@@ -34,7 +34,7 @@ _____________|','   ///_/-------------/   |                 \_/_________________
 
 > **Senior DevSecOps & Threat Intelligence Engineer · AppSec · Backend Engineering · AI Automation**
 >
-> 55 Threat Lab reports · 4 Zenodo DOIs · 480h Red Team residency (Hackers do Bem) · 50+ certifications
+> 55 Threat Lab reports · 5 Zenodo DOIs · 480h Red Team residency (Hackers do Bem) · 50+ certifications
 >
 > [Portfolio](https://home.chavatte.dpdns.org/) · [Threat Lab](https://home.chavatte.dpdns.org/articles) · [LinkedIn](https://www.linkedin.com/in/jcchavatte/) · [ORCID 0009-0001-8432-4349](https://orcid.org/0009-0001-8432-4349)
 
